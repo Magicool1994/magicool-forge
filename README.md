@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-ep09.png" alt="Magicool 造物装备库 Banner" width="100%" />
+<img src="./assets/banner-forge.png" alt="Magicool Forge · 造物装备库" width="100%" />
 
 # Magicool 造物装备库 · Magicool Forge
 
