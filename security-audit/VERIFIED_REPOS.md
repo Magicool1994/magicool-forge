@@ -27,4 +27,4 @@
 
 > 📌 **提醒**：即使是从官方主仓安装，也建议养成习惯——安装后用本目录的 `audit-skills.sh` / `audit-skills.ps1` 扫一眼，或者直接让你的 AI 助手先「只读审查 `SKILL.md` 与附带脚本」再启用。
 
-想推荐新的官方优质工具或申请源码安全复核？请提交 [安全复核 Issue](../../../issues/new?template=submit-skill-audit.md)。
+想推荐新的官方优质工具或申请源码安全复核？请提交 [安全复核 Issue](https://github.com/Magicool1994/magicool-forge/issues/new?template=submit-skill-audit.md)。

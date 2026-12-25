@@ -53,7 +53,7 @@
 2. **纯明文、可审计**：绝不收录混淆压缩后的黑盒脚本或携带异常 `node_modules` 依赖的纯提示词技能包。
 3. **每期实战亲测**：所有视觉动效组件与效率脚本均在 Magicool 真实视频生产或个人工作流中跑通后再入库。
 
-如果你有想让我帮你复核源码的 AI 技能或插件，欢迎提交 [安全复核申请 Issue](../../issues/new?template=submit-skill-audit.md)。
+如果你有想让我帮你复核源码的 AI 技能或插件，欢迎提交 [安全复核申请 Issue](https://github.com/Magicool1994/magicool-forge/issues/new?template=submit-skill-audit.md)。
 
 ---
 
