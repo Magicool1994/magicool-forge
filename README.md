@@ -65,11 +65,15 @@
   - 每期视频同款开源组件的使用答疑与迭代更新通知
   - Vibe Coding 实战踩坑交流（Remotion 动效 / AI Skill 封装 / 效率小工具 / 一人公司自动化）
   - **每周精选群友真实痛点免费改造**（你的重复活痛点，可能就是下一期视频和开源工具主角）
-- **入群方式（二选一，防广告骚扰）**：
-  - 📋 **方式一（推荐）**：填写 30 秒入群小表单（备注你最想用 AI 解决的 1 个具体场景）→ `[在此替换为你的飞书/腾讯问卷链接]`
-  - 💬 **方式二**：微信扫码关注公众号 / 企微活码，自动弹出最新群入口 → *(将群二维码图片保存为 [`assets/community-qr.png`](./assets/community-qr-placeholder.md) 后在此展示)*
+- **入群方式**：微信扫码添加 **Magicool**，备注 **`造物`** 或 **`VibeCoding`** 即可拉进交流群（商业定制 / 团队实战陪跑同样可备注说明）。
 
-> 💡 商业工作流定制 / 团队 Vibe Coding 内训与小班实战陪跑，可通过群内或主页私信联系。
+<div align="center">
+
+<img src="./assets/community-qr.png" alt="Magicool Vibe Coding 造物群二维码" width="220" />
+
+*微信扫码添加 Magicool · 备注「造物」拉进 Vibe Coding 交流群*
+
+</div>
 
 ---
 
